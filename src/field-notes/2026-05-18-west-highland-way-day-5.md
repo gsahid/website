@@ -43,6 +43,9 @@ Shortly after Loch Lomond, we made a brief stop at Beinglas Campsite to refill o
 Today was longer in distance but far less technical than the Loch Lomond section. Much of the trail followed old military roads built in the 1700s during the Jacobite rebellion — level and wide, but relentlessly hard on the knees. Once we left Beinglas behind, the space opened right up, and I stopped to do some sketching, wanting to capture the Highlands in watercolor before the light changed.
 
 
+{% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-5/painting.jpg", "Sketch" %}
+
+
 {% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-5/DSCF0780.jpg", "The road ahead" %}
 
 {% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-5/DSCF0782.jpg", "One of the West Highland Way waymarks" %}
@@ -80,3 +83,5 @@ In the evening, we reflected on our day so far and I had to admit that the latte
 {% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-5/DSCF0808.jpg", "Forestry work" %}
 
 {% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-5/DSCF0811.jpg", "Our camping spot for tonight" %}
+
+{% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-5/camp.jpg", "Tent under the bridge" %}

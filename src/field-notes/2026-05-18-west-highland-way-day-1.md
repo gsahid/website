@@ -88,3 +88,5 @@ At this point my legs were ready to give out, but the idea of finding a spot wor
 {% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-1/DSCF0509.jpg", "Approaching Conic Hill" %}
 
 {% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-1/DSCF0516.jpg", "Our camping spot for the night" %}
+
+{% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-1/camp.jpg", "Tent sketch" %}

@@ -56,6 +56,9 @@ There wasn't much on Google Maps, so I searched for him properly. There were ver
 
 Like Tom Weir whose memorial we passed by yesterday, he also had a passion for walking in the Scottish mountains. A paragraph in his obituary contained some of the nicest things you can write about the hiker in your life: "Walking the hills of Scotland can be a dull pastime in bad weather but an excursion in the company of Tom was always exciting. On these trips I learned more about global economics, politics, and philosophy than I have grasped from a lifetime of book reading." He sounded like a phenomenal person to have known. The bench, wherever it had gone, felt like the right place to eat lunch and think about the people who have inspired us, and are no longer here.
 
+
+{% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-3/lunch.jpg", "Sketch from the lunch spot" %}
+
 We continued along the track at a steady pace until the diversion ended and the two paths rejoined into one trail, which would carry us all the way to the end of Loch Lomond. We'd decided to stop somewhere after the Rowchoish Bothy, one of many free bothies owned and maintained by the Mountain Bothy Association. A bothy is a simple stone building with basic furniture, free for anyone to use as shelter. They used to belong to farmers, rented out to the shepherds who worked the land, then was out of use until the association took over. We didn't get to see this one since it sits on the low trail just before the diversion, but I had noted of its location in case the weather turned and we needed something sturdier than a tent to get through the night.
 
 Fortunately, the weather seemed to be only getting better as the day continued. By the time we passed the junction, the sun was still high and stopping felt wrong. But we couldn't push too far ahead either, since the next day we had a hotel booked in Ardlui, a pause at the halfway point, a small celebration of the fact that we had made it this far.
@@ -65,3 +68,6 @@ A FarOut comment had tipped us off about a wild camping spot two kilometer past 
 {% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-3/DSCF0687.jpg", "Our camping spot" %}
 
 {% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-3/DSCF0689.jpg", "Reading to kill time" %}
+
+{% image "https://pub-b61096e0d85d4ca4b13ec99471178910.r2.dev/field-notes/whw-day-3/camp.jpg", "Camp sketch" %}
+
