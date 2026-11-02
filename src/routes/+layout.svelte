@@ -24,10 +24,6 @@
 
 <style>
   .app-shell {
-    min-height: 100vh;
-  }
-
-  main {
-    padding-bottom: var(--spacing-3xl);
+    min-height: 100dvh;
   }
 </style>

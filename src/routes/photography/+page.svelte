@@ -1,6 +1,6 @@
 <script>
   import PhotoSlideshow from '$lib/components/PhotoSlideshow.svelte';
-  import { featuredPhotos } from '$lib/photography';
+  import { featuredPhotos, projects } from '$lib/photography';
   import { site } from '$lib/site';
 </script>
 
@@ -9,4 +9,4 @@
   <meta name="description" content="Selected street photography by Galuh Sahid." />
 </svelte:head>
 
-<PhotoSlideshow photos={featuredPhotos} />
+<PhotoSlideshow photos={featuredPhotos} projectItems={projects} allowGrid />

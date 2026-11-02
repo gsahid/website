@@ -1,5 +1,6 @@
 <script>
-  import { formatFieldNoteArchiveDate } from '$lib/field-notes-format';
+  import SiteHeader from '$lib/components/SiteHeader.svelte';
+  import { formatFieldNotePostDate } from '$lib/field-notes-format';
 
   let { page } = $props();
 
@@ -8,9 +9,7 @@
 </script>
 
 <section class="field-notes-shell">
-  <header class="field-notes-hero container-editorial">
-    <h1>Field Notes</h1>
-  </header>
+  <SiteHeader title="Field Notes" />
 
   <div class="field-notes-toolbar-wrap container-editorial">
     <div class="field-notes-toolbar" aria-label="Field notes filters">
@@ -71,7 +70,9 @@
           {/if}
 
           <div class="note-card-body">
-            <p class="meta">{formatFieldNoteArchiveDate(note.date)}</p>
+            <time class="note-card-date" datetime={note.date.toISOString()}>
+              {formatFieldNotePostDate(note.date)}
+            </time>
             <h2>
               {note.title}
               {#if note.subtitle}
@@ -86,14 +87,14 @@
   </div>
 
   {#if page.totalPages > 1}
-    <nav class="archive-pagination container-editorial" aria-label="Field notes pagination">
+    <nav class="archive-pagination" aria-label="Field notes pagination">
       {#if page.prevPageHref}
         <a class="pagination-link" href={page.prevPageHref}>← Newer posts</a>
       {:else}
         <span class="pagination-spacer"></span>
       {/if}
 
-      <p class="meta">Page {page.pageNumber} of {page.totalPages}</p>
+      <p class="pagination-count">Page {page.pageNumber} of {page.totalPages}</p>
 
       {#if page.nextPageHref}
         <a class="pagination-link" href={page.nextPageHref}>Older posts →</a>
@@ -106,29 +107,9 @@
 
 <style>
   .field-notes-shell {
+    background: var(--palette-porcelain);
+    color: #090909;
     padding-bottom: var(--spacing-3xl);
-  }
-
-  .field-notes-hero {
-    display: grid;
-    gap: var(--spacing-md);
-    padding-top: var(--spacing-3xl);
-    padding-bottom: var(--spacing-xl);
-  }
-
-  h1 {
-    max-width: 12ch;
-    font-size: clamp(2.2rem, 5vw, 4rem);
-    line-height: 0.94;
-    letter-spacing: -0.05em;
-    margin: 0;
-  }
-
-  .field-notes-hero-lede {
-    max-width: 44rem;
-    color: var(--text-secondary);
-    font-size: var(--text-lg);
-    margin: 0;
   }
 
   .field-notes-toolbar-wrap {
@@ -177,7 +158,8 @@
   .field-notes-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: var(--spacing-xl);
+    column-gap: clamp(48px, 5vw, 88px);
+    row-gap: var(--spacing-3xl);
     padding-top: var(--spacing-2xl);
   }
 
@@ -188,14 +170,15 @@
 
   .note-card-link {
     display: grid;
-    gap: var(--spacing-md);
+    gap: 20px;
     color: inherit;
     text-decoration: none;
   }
 
   .note-card-image {
+    display: block;
     width: 100%;
-    aspect-ratio: 4 / 3;
+    aspect-ratio: 3 / 2;
     object-fit: cover;
     border: 1px solid var(--border);
     transition: transform var(--transition-fast);
@@ -205,10 +188,17 @@
     transform: scale(1.01);
   }
 
+  .note-card-date {
+    display: block;
+    color: #090909;
+    font: 400 15px/1.4 var(--font-mono);
+  }
+
   .note-card-body h2 {
-    margin-top: var(--spacing-sm);
-    font-size: clamp(1.45rem, 2vw, 2rem);
-    line-height: 1.05;
+    margin: 10px 0 0;
+    color: #090909;
+    font: 600 18px/1.35 var(--font-sans);
+    letter-spacing: -0.01em;
   }
 
   .note-card-separator {
@@ -220,20 +210,28 @@
 
   .note-card-subtitle {
     display: inline;
-    color: var(--text-secondary);
-    font-weight: 300;
+    color: inherit;
+    font-weight: 400;
+  }
+
+  .note-card-link:hover .note-card-body h2,
+  .note-card-link:focus-visible .note-card-body h2 {
+    color: var(--palette-meadow);
   }
 
   .archive-pagination {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
-    align-items: center;
-    gap: var(--spacing-md);
-    padding-top: var(--spacing-2xl);
+    align-items: start;
+    gap: 77px;
+    margin-top: var(--spacing-3xl);
+    padding: 40px;
+    border-top: 1px solid color-mix(in srgb, #090909 20%, transparent);
   }
 
   .pagination-link {
-    color: var(--text-primary);
+    color: #090909;
+    font: 400 16px/1.3 var(--font-sans);
     text-decoration: none;
     transition: color var(--transition-fast);
   }
@@ -244,6 +242,14 @@
 
   .pagination-link:last-child {
     justify-self: end;
+    text-align: right;
+  }
+
+  .pagination-count {
+    margin: 0;
+    color: #090909;
+    font: 400 16px/1.3 var(--font-sans);
+    text-align: center;
   }
 
   .pagination-spacer {
@@ -254,21 +260,23 @@
   @media (max-width: 900px) {
     .field-notes-grid {
       grid-template-columns: 1fr;
+      row-gap: var(--spacing-2xl);
     }
   }
 
   @media (max-width: 640px) {
-    h1 {
-      max-width: 10ch;
-    }
-
     .archive-pagination {
       grid-template-columns: 1fr;
       justify-items: start;
+      gap: 20px;
+      padding: 32px 24px;
     }
 
     .pagination-link:last-child {
       justify-self: start;
+      text-align: left;
     }
+
+    .pagination-count { text-align: left; }
   }
 </style>

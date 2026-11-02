@@ -1,0 +1,22 @@
+---
+title: "The World is Your Oyster (Terms and Conditions Apply)"
+date: 2022-07-12
+---
+
+> "I expected them to interrogate me at the airport and they did."
+
+I found this sentence on the first page of Isabella Hammad's novel _Enter Ghost_ and stopped reading. It didn't give me the shattering emotional impact of Camus' famous icy cold opening line in _L'Etranger_, but it resonated with the mundane and exhausting truth of my own lived experience. How many times had I spoken this exact sentence? How many dinner parties and coffee dates had featured some variation of this same tired story?
+
+I remember once, after twenty hours of travel to a country I'd been looking forward to visiting for years, being pulled aside for questioning. During the final leg of my flight, while others dozed around me, I had rehearsed my answers like lines for a play - much like how the main character of _Enter Ghost_ was struggling to memorize her lines for a Hamlet production that she was taking part in at the West Bank: where I was staying (a small hotel in the tourist district), why I was visiting (tourism), how long I planned to stay (two weeks because I have a new job to go back to), what other country did you visit previously (Myanmar). I watched other travelers ahead of me breeze through with a casual mention of their hotel name, their passports stamped without a second glance, and off they went on their merry way. But I knew my face, my name, my passport would trigger additional scrutiny.
+
+The interrogation in the room lasted forty minutes. I didn't know whether to be happy or sad that the performance I'd rehearsed on the plane unfolded exactly as anticipated. At least, I hadn't wasted the forty minutes I could have spent mindlessly scrolling the in-flight entertainment screen and watching season three of a TV show I had never heard of. But it was such a shame that it was needed in the first place. When I was finally released, I felt not relief but instead, a dull confirmation: that the world is my oyster, but terms and conditions apply.
+
+My friend once said, referring to a country he is a citizen of: "our immigration system is based on vibe check." I had never thought to use the term _vibe check_ to describe an experience that has, dare I say, shaped the trajectory of my life. But he was right. The border officer looks at your passport, then at your face, then back at your passport. Somewhere between those tiny gestures, they are deciding whether you get to cross this invisible line. When they ask you about your itinerary, it is probably not really because they are curious what kind of tourist places you're interested in - they are trying to assess your right to stand on the other side of the line.
+
+*Borders aren't real*, I would tell myself, as if repeating it like a chant would make the consequences less real, too. *They are not real in the way that mountains or oceans are real. They are just lines on a map that exist at some point in time, some people decided to draw lines on maps and decide these lines separate one nation from another, one "us" from another "them" and we all agree to act like they do.* Whatever assessment they had made of me was, I wanted to believe, just the next page of that fiction.
+
+But I can't refute the fact that despite being made-up lines, they do hold such power over how I move through the world. The roadblocks are real: in my case, they have cost me possibly career-changing retreats and conferences, despite full sponsorships. 
+
+What Hammad captured in that single sentence was the peculiar resignation that comes with anticipating judgment. I had felt it when I stood there by the counter, waiting for another officer to come and lead me to the interrogation room. *I expected them to interrogate me at the airport and they did.* Here, the narrator holds both the knowledge of what's coming and the confirmation that her knowledge was right. It's a closed loop of expectation and fulfillment, except the fulfillment was of the bittersweet kind: it was the strange satisfaction that you experience when you are right about something you had hoped wasn't true.
+
+I picked up the book again and continued reading. A part of me, though, was left at that border crossing, standing in line with all the other travelers, waiting for a stranger to decide which side of the line I belonged on.

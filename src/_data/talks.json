@@ -1,0 +1,79 @@
+[
+  {
+    "year": "2026",
+    "title": "The Full-Stack AI Panel",
+    "event": "Merantix, DE",
+    "href": "https://www.merantix-aicampus.com/event/the-full-ai-stack"
+  },
+  {
+    "year": "2024",
+    "title": "Python data transformations at scale with dbt and Astronomer Cosmos",
+    "event": "PyData Berlin, DE"
+  },
+  {
+    "year": "2023",
+    "title": "1st winner: Space for International Development & Humanitarian Aid",
+    "event": "CASSINI Hackathon Germany, Munich, DE",
+    "href": "https://vimeo.com/883205997/be5b5cd9a4"
+  },
+  {
+    "year": "2021",
+    "title": "CLIP model trained on Indonesian data",
+    "event": "PyCon ID, ID",
+    "href": "https://speakerdeck.com/galuhsahid/clip-indonesian"
+  },
+  {
+    "year": "2020",
+    "title": "(Keynote) A whirlwind tour of machine learning with Tensorflow",
+    "event": "Women Techmakers - International Women's Day 2020",
+    "href": "https://speakerdeck.com/galuhsahid/a-whirlwind-tour-of-machine-learning-with-tensorflow/"
+  },
+  {
+    "year": "2020",
+    "title": "BERT for Text Classification with Keras/Tensorflow 2",
+    "event": "WTM DevFest MY & SG",
+    "href": "https://gdg.community.dev/events/details/google-gdg-kuala-lumpur-presents-wtm-devfest-kuala-lumpur-singapore-2020/"
+  },
+  {
+    "year": "2020",
+    "title": "Build your own image classifier with machine learning",
+    "event": "Gojek, ID",
+    "href": "https://www.loket.com/event/belajar-bareng-team-data-science-gojek_p41U"
+  },
+  {
+    "year": "2020",
+    "title": "Start-up coffee chat: machine learning",
+    "event": "Google Developers Space, SG",
+    "href": "https://www.youtube.com/watch?v=CY0RiwpG9TM"
+  },
+  {
+    "year": "2019",
+    "title": "E-commerce merchant classification using website information",
+    "event": "9th International Conference on Web Intelligence, Mining and Semantics, KR",
+    "href": "https://dl.acm.org/doi/10.1145/3326467.3326486"
+  },
+  {
+    "year": "2019",
+    "title": "Introduction to word embeddings",
+    "event": "PyCon CZ, CZ",
+    "href": "https://speakerdeck.com/galuhsahid/devfest-machine-learning-on-the-web/"
+  },
+  {
+    "year": "2019",
+    "title": "Machine learning on the web",
+    "event": "DevFest BN, MY, SG",
+    "href": "https://speakerdeck.com/galuhsahid/devfest-machine-learning-on-the-web/"
+  },
+  {
+    "year": "2018",
+    "title": "Building command-line tools and dashboards with JavaScript",
+    "event": "ScotlandJS, GB",
+    "href": "https://speakerdeck.com/galuhsahid/building-command-line-tools-and-dashboards-with-javascript/"
+  },
+  {
+    "year": "2017",
+    "title": "Estimating the collected funding amount of the social project campaigns in a crowdfunding platform",
+    "event": "2017 International Conference on Advanced Computer Science and Information Systems (ICACSIS), ID",
+    "href": "https://ieeexplore.ieee.org/document/8355046"
+  }
+]

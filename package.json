@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "prepare": "svelte-kit sync || echo ''",
-    "upload:photos": "node scripts/upload-photography.mjs"
+    "upload:photos": "node scripts/upload-photography.mjs",
+    "generate:photo-thumbnails": "node scripts/upload-photography-thumbnails.mjs"
   },
   "devDependencies": {
     "@sveltejs/adapter-static": "^3.0.10",

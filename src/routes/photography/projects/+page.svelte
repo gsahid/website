@@ -51,8 +51,18 @@
   }
 
   .cover {
+    position: relative;
     aspect-ratio: 4 / 3;
     overflow: hidden;
+  }
+
+  .cover::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: transparent;
+    -webkit-touch-callout: none;
   }
 
   .cover img {

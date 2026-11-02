@@ -1,8 +1,9 @@
 <script>
   import { browser } from '$app/environment';
   import { onDestroy, onMount } from 'svelte';
+  import SiteHeader from '$lib/components/SiteHeader.svelte';
   import { fallbackMapTheme, getMapStyle, resolveMapTheme } from '$lib/map-system';
-  import { site } from '$lib/site';
+  import { contactLinks, site } from '$lib/site';
   import 'maplibre-gl/dist/maplibre-gl.css';
 
   export let data;
@@ -381,9 +382,7 @@
 </svelte:head>
 
 <section class="sketches-shell">
-  <header class="sketches-hero container-editorial">
-    <h1>Sketches</h1>
-  </header>
+  <SiteHeader title="Sketches" />
 
   <div class="sketches-toolbar-wrap container-editorial">
     <div class="sketches-toolbar" aria-label="Sketch controls">
@@ -571,8 +570,8 @@
               </span>
             </span>
             <span class="sketch-card-body">
+              <span class="sketch-card-date">{sketch.dateLabel ?? sketch.year}</span>
               <span class="sketch-card-title">{sketch.images[0].title}</span>
-              <span class="meta sketch-card-date">{sketch.dateLabel ?? sketch.year}</span>
             </span>
           </button>
         {/each}
@@ -580,6 +579,28 @@
     {/if}
   </div>
 </section>
+
+<footer class="sketches-footer">
+  <div class="footer-group pages">
+    <span>Pages</span>
+    <div class="footer-links">
+      <a href="/">Work</a>
+      <a href="/sketches">Sketches</a>
+      <a href="/">Talks</a>
+      <a href="/photography">Photography</a>
+      <a href="/">Writings</a>
+      <a href="/field-notes">Field Notes</a>
+    </div>
+  </div>
+  <div class="footer-group">
+    <span>Contact</span>
+    <div class="contact-links">
+      {#each contactLinks as link}
+        <a href={link.href}>{link.label}</a>
+      {/each}
+    </div>
+  </div>
+</footer>
 
 {#if lightboxOpen && activeSketch && activeImage}
   <div
@@ -639,29 +660,9 @@
 
 <style>
   .sketches-shell {
+    background: var(--palette-porcelain);
+    color: #090909;
     padding-bottom: var(--spacing-3xl);
-  }
-
-  .sketches-hero {
-    display: grid;
-    gap: var(--spacing-md);
-    padding-top: var(--spacing-3xl);
-    padding-bottom: var(--spacing-xl);
-  }
-
-  h1 {
-    max-width: 12ch;
-    font-size: clamp(2.6rem, 5vw, 4.5rem);
-    line-height: 0.98;
-    letter-spacing: -0.05em;
-    margin: 0;
-  }
-
-  .sketches-hero-lede {
-    max-width: 44rem;
-    color: var(--text-secondary);
-    font-size: var(--text-lg);
-    margin: 0;
   }
 
   .sketches-toolbar-wrap {
@@ -710,7 +711,7 @@
   .sketches-layout {
     display: grid;
     gap: var(--spacing-xl);
-    padding-top: var(--spacing-xl);
+    padding-top: var(--spacing-2xl);
   }
 
   .sketch-detail-image-frame {
@@ -763,8 +764,10 @@
   }
 
   .sketch-detail-copy h2 {
-    margin-bottom: var(--spacing-sm);
-    font-size: clamp(1.7rem, 2vw, 2.1rem);
+    margin: 0 0 14px;
+    color: #090909;
+    font: 600 18px/1.35 var(--font-sans);
+    letter-spacing: -0.01em;
   }
 
   .sketch-detail-description {
@@ -774,7 +777,7 @@
 
   .sketch-meta-list {
     display: grid;
-    gap: var(--spacing-xs);
+    gap: 8px;
   }
 
   .sketch-meta-item {
@@ -782,7 +785,8 @@
     align-items: start;
     gap: var(--spacing-sm);
     margin: 0;
-    color: var(--text-secondary);
+    color: #090909;
+    font: 400 15px/1.4 var(--font-mono);
   }
 
   .sketch-meta-item .material-symbol {
@@ -791,7 +795,9 @@
   }
 
   .sketch-detail-description {
-    margin-top: var(--spacing-md);
+    margin-top: 20px;
+    color: #090909;
+    font: 400 17px/1.42 var(--font-serif);
   }
 
   .sketch-detail-thumbs {
@@ -862,13 +868,14 @@
 
   .sketch-grid {
     display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: var(--spacing-xl) var(--spacing-lg);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: clamp(48px, 5vw, 88px);
+    row-gap: var(--spacing-3xl);
   }
 
   .sketch-card {
     display: grid;
-    gap: var(--spacing-md);
+    gap: 20px;
     padding: 0;
     text-align: left;
     color: inherit;
@@ -882,8 +889,8 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    aspect-ratio: 3 / 4;
-    padding: var(--spacing-md);
+    aspect-ratio: 3 / 2;
+    padding: var(--spacing-lg);
     overflow: hidden;
     background: var(--surface-elevated);
   }
@@ -929,19 +936,57 @@
 
   .sketch-card-body {
     display: grid;
-    gap: calc(var(--spacing-xs) / 2);
+    gap: 10px;
     padding: 0;
   }
 
   .sketch-card-title {
-    font-family: var(--font-serif);
-    font-size: var(--text-lg);
-    line-height: 1.2;
-    color: var(--text-primary);
+    color: #090909;
+    font: 600 18px/1.35 var(--font-sans);
+    letter-spacing: -0.01em;
   }
 
   .sketch-card-date {
-    color: var(--text-muted);
+    color: #090909;
+    font: 400 15px/1.4 var(--font-mono);
+  }
+
+  .sketch-card:hover .sketch-card-title,
+  .sketch-card:focus-visible .sketch-card-title {
+    color: var(--palette-meadow);
+  }
+
+  .sketches-footer {
+    min-height: 220px;
+    padding: 52px 40px;
+    display: flex;
+    gap: 77px;
+    background: var(--palette-meadow);
+  }
+
+  .footer-group { min-width: 175px; }
+
+  .footer-group > span {
+    display: block;
+    margin-bottom: 14px;
+    color: #5a5656;
+    font: 400 16px/1.25 var(--font-mono);
+  }
+
+  .footer-links {
+    display: grid;
+    grid-template-columns: 160px 180px;
+  }
+
+  .footer-group a {
+    color: #090909;
+    font: 400 20px/1.25 var(--font-sans);
+    text-decoration: none;
+  }
+
+  .contact-links {
+    display: flex;
+    flex-direction: column;
   }
 
   .sketch-lightbox {
@@ -1040,15 +1085,10 @@
     color: rgba(244, 241, 234, 0.7);
   }
 
-  @media (max-width: 1200px) {
-    .sketch-grid {
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-    }
-  }
-
   @media (max-width: 900px) {
     .sketch-grid {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: 1fr;
+      row-gap: var(--spacing-2xl);
     }
 
     .sketches-map {
@@ -1057,10 +1097,6 @@
   }
 
   @media (max-width: 760px) {
-    h1 {
-      max-width: 11ch;
-    }
-
     .sketches-toolbar,
     .sketch-detail-nav {
       flex-direction: column;
@@ -1069,6 +1105,12 @@
 
     .sketch-grid {
       grid-template-columns: 1fr;
+    }
+
+    .sketches-footer {
+      padding: 40px 24px 48px;
+      flex-wrap: wrap;
+      gap: 40px;
     }
 
     .sketch-detail-overlay {
