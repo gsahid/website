@@ -7,6 +7,64 @@ const WRITING_FILES = import.meta.glob('/src/writing/*.md', {
 	import: 'default'
 });
 
+const STORYGRAPH_BOOKS = [
+	['The Wall', 'Marlen Haushofer'],
+	['The Story of a New Name', 'Elena Ferrante'],
+	['Those Who Leave and Those Who Stay', 'Elena Ferrante'],
+	['The Story of the Lost Child', 'Elena Ferrante'],
+	['The Employees', 'Olga Ravn'],
+	['Under the Eye of the Big Bird', 'Hiromi Kawakami'],
+	["Giovanni's Room", 'James Baldwin'],
+	['Big Chief', 'Jon Hickey'],
+	['On the Calculation of Volume IV', 'Solvej Balle'],
+	['On the Calculation of Volume V', 'Solvej Balle'],
+	['The Garden Against Time', 'Olivia Laing'],
+	['The Alternatives', 'Caoilinn Hughes'],
+	['London Falling', 'Patrick Radden Keefe'],
+	['Flesh', 'David Szalay'],
+	['Whistler', 'Ann Patchett'],
+	['The Things We Never Say', 'Elizabeth Strout'],
+	['Audition', 'Katie Kitamura'],
+	['Weimar', 'Katja Hoyer'],
+	['SPQR', 'Mary Beard'],
+	['Saha', 'Cho Nam-joo'],
+	['The Castle', 'Franz Kafka'],
+	['Griffin & Sabine', 'Nick Bantock'],
+	['Big Swiss', 'Jen Beagin'],
+	['If We Burn', 'Vincent Bevins'],
+	['Bonsai', 'Alejandro Zambra'],
+	['Contrapposto', 'Dave Eggers'],
+	['Transcription', 'Ben Lerner'],
+	['There Is a Monster Behind the Door', 'Gaëlle Bélem'],
+	['Laut Bercerita', 'Leila Chudori'],
+	['Kim Ji-young, Born 1982', 'Cho Nam-joo'],
+	['Intimacies', 'Katie Kitamura'],
+	['Life of M', 'Rachel Cusk'],
+	['Switzy', 'Emma Cline'],
+	['Fierceland', 'Omar Musa'],
+	['One Hundred Years of Solitude', 'Gabriel García Márquez'],
+	['Air', 'Christian Kracht'],
+	['The Discomfort of Evening', 'Lucas Rijneveld'],
+	['Amsterdam', 'Ian McEwan'],
+	['Endling', 'Maria Reva'],
+	['Representations of the Intellectual', 'Edward W. Said'],
+	['Cantik itu Luka', 'Eka Kurniawan']
+];
+
+function storygraphUrl(title, author) {
+	return `https://app.thestorygraph.com/browse?search_term=${encodeURIComponent(`${title} ${author}`)}`;
+}
+
+function linkStorygraphBooks(html) {
+	return STORYGRAPH_BOOKS.reduce((linkedHtml, [title, author]) => {
+		const escapedTitle = title.replace(/&/g, '&amp;').replace(/'/g, '&#39;');
+		const bookMarkup = `<em>${escapedTitle}</em>`;
+		const original = `${bookMarkup}, by ${author}`;
+		const replacement = `<a href="${storygraphUrl(title, author)}">${bookMarkup}</a>, by <strong>${author}</strong>`;
+		return linkedHtml.replaceAll(original, replacement);
+	}, html);
+}
+
 function slugFromPath(path) {
 	return path.split('/').pop().replace(/\.md$/, '').replace(/^\d{4}-\d{2}-\d{2}-/, '');
 }
@@ -36,7 +94,7 @@ function buildWriting([path, rawSource]) {
 		image: data.image || '',
 		imageAlt: data.imageAlt || '',
 		imageCaption: data.imageCaption || '',
-		html: marked.parse(content),
+		html: data.title === '2026 Reads' ? linkStorygraphBooks(marked.parse(content)) : marked.parse(content),
 		url: `/writing/${slug}/`
 	};
 }
