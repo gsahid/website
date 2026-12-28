@@ -563,16 +563,7 @@
       <section class="sketch-grid" aria-label="Sketch grid">
         {#each filteredSketches as sketch}
           <button type="button" class="sketch-card" onclick={() => openSketchInLightbox(sketch)} aria-label={`Expand ${sketch.images[0].title}`}>
-            <span class="sketch-card-image-frame">
-              <img src={sketch.images[0].path} alt={sketch.images[0].title} class="sketch-card-image" loading="lazy" />
-              <span class="sketch-card-expand" aria-hidden="true">
-                <span class="material-symbol">open_in_full</span>
-              </span>
-            </span>
-            <span class="sketch-card-body">
-              <span class="sketch-card-date">{sketch.dateLabel ?? sketch.year}</span>
-              <span class="sketch-card-title">{sketch.images[0].title}</span>
-            </span>
+            <img src={sketch.images[0].path} alt={sketch.images[0].title} class="sketch-card-image" loading="lazy" />
           </button>
         {/each}
       </section>
@@ -868,40 +859,26 @@
 
   .sketch-grid {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    column-gap: clamp(48px, 5vw, 88px);
-    row-gap: var(--spacing-3xl);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
   }
 
   .sketch-card {
-    display: grid;
-    gap: 20px;
+    position: relative;
+    display: block;
+    aspect-ratio: 1;
     padding: 0;
-    text-align: left;
-    color: inherit;
-    background: transparent;
+    overflow: hidden;
+    background: var(--surface-elevated);
     border: 0;
     cursor: zoom-in;
   }
 
-  .sketch-card-image-frame {
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    aspect-ratio: 3 / 2;
-    padding: var(--spacing-lg);
-    overflow: hidden;
-    background: var(--surface-elevated);
-  }
-
   .sketch-card-image {
     display: block;
-    max-width: 100%;
-    max-height: 100%;
-    width: auto;
-    height: auto;
-    object-fit: contain;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
     transition: transform var(--transition-slow, 320ms ease);
   }
 
@@ -909,51 +886,10 @@
     transform: scale(1.03);
   }
 
-  .sketch-card-expand {
-    position: absolute;
-    top: var(--spacing-sm);
-    right: var(--spacing-sm);
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: 2rem;
-    height: 2rem;
-    background: var(--surface-overlay);
-    border: 1px solid var(--border);
-    color: var(--text-primary);
-    opacity: 0;
-    transition: opacity var(--transition-fast);
-  }
-
-  .sketch-card:hover .sketch-card-expand,
-  .sketch-card:focus-visible .sketch-card-expand {
-    opacity: 1;
-  }
-
-  .sketch-card-expand .material-symbol {
-    font-size: 1rem;
-  }
-
-  .sketch-card-body {
-    display: grid;
-    gap: 10px;
-    padding: 0;
-  }
-
-  .sketch-card-title {
-    color: #090909;
-    font: 600 18px/1.35 var(--font-sans);
-    letter-spacing: -0.01em;
-  }
-
-  .sketch-card-date {
-    color: #090909;
-    font: 400 15px/1.4 var(--font-mono);
-  }
-
-  .sketch-card:hover .sketch-card-title,
-  .sketch-card:focus-visible .sketch-card-title {
-    color: var(--palette-meadow);
+  .sketch-card:focus-visible {
+    z-index: 1;
+    outline: 3px solid var(--palette-meadow);
+    outline-offset: -3px;
   }
 
   .sketches-footer {
@@ -1086,11 +1022,6 @@
   }
 
   @media (max-width: 900px) {
-    .sketch-grid {
-      grid-template-columns: 1fr;
-      row-gap: var(--spacing-2xl);
-    }
-
     .sketches-map {
       min-height: 60vh;
     }
@@ -1101,10 +1032,6 @@
     .sketch-detail-nav {
       flex-direction: column;
       align-items: start;
-    }
-
-    .sketch-grid {
-      grid-template-columns: 1fr;
     }
 
     .sketches-footer {
