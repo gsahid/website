@@ -168,6 +168,15 @@
     margin-top: 8px;
   }
 
+  .writing-prose :global(li p img) {
+    display: block;
+    width: 260px !important;
+    max-width: 260px !important;
+    height: auto;
+    margin: 0 auto 16px;
+    mix-blend-mode: multiply;
+  }
+
   .writing-prose :global(h2),
   .writing-prose :global(h3) {
     margin: 40px 0 16px;
