@@ -39,7 +39,7 @@
         </p>
 
         <p>
-          Elsewhere, I’m an avid <a href="https://library.velouria.dev">reader</a>, <a href="/sketches">urban sketcher</a>, and <a href="/photography">street photographer</a>. My photography has been exhibited in Jakarta and <a href="https://www.mspfestival.com/cafe-leo">Montreal</a> and published in <a href="https://www.eyeshotstreetphotography.com/shop/magazines/no-mans-land-18">Eyeshot Magazine</a>. I also enjoy spending time outdoors and <a href="/field-notes">writing field notes from my journeys</a>.
+          Elsewhere, I’m an avid <a href="https://galuhsahid.com/library">reader</a>, <a href="/sketches">urban sketcher</a>, and <a href="/photography">street photographer</a>. My photography has been exhibited in Jakarta and <a href="https://www.mspfestival.com/cafe-leo">Montreal</a> and published in <a href="https://www.eyeshotstreetphotography.com/shop/magazines/no-mans-land-18">Eyeshot Magazine</a>. I also enjoy spending time outdoors and <a href="/field-notes">writing field notes from my journeys</a>.
         </p>
       </div>
     </section>
@@ -110,7 +110,7 @@
   </main>
 
   <footer>
-    <div class="footer-group pages"><span>Pages</span><div class="footer-links"><button type="button" onclick={() => activatePanel('work')}>Work</button><a href="/sketches">Sketches</a><button type="button" onclick={() => activatePanel('talks')}>Talks</button><a href="/photography">Photography</a><button type="button" onclick={() => activatePanel('writing')}>Writings</button><a href="/field-notes">Field Notes</a></div></div>
+    <div class="footer-group pages"><span>Pages</span><div class="footer-links"><button type="button" onclick={() => activatePanel('work')}>Work</button><a href="/sketches">Sketches</a><button type="button" onclick={() => activatePanel('talks')}>Talks</button><a href="/photography">Photography</a><button type="button" onclick={() => activatePanel('writing')}>Writings</button><a href="/field-notes">Field Notes</a><a href="/library">Library</a></div></div>
     <div class="footer-group"><span>Contact</span><div class="contact-links">{#each contactLinks as link}<a href={link.href}>{link.label}</a>{/each}</div></div>
   </footer>
 </div>
