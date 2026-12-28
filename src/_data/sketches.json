@@ -1,6 +1,156 @@
 {
   "sketches": [
     {
+      "id": "london-national-gallery",
+      "location": "The National Gallery, London, England",
+      "category": "",
+      "country": "England",
+      "latitude": 51.5089,
+      "longitude": -0.1283,
+      "date": "2026-07-05",
+      "images": [
+        {
+          "path": "/assets/images/sketches/national-gallery.jpg",
+          "title": "The Painter's Daughters Chasing a Butterfly"
+        }
+      ]
+    },
+    {
+      "id": "mongolia-khogno-khan-mountains",
+      "location": "Khogno Khan Nature Reserve, Mongolia",
+      "category": "",
+      "country": "Mongolia",
+      "latitude": 47.154,
+      "longitude": 103.719,
+      "date": "2026-06-12",
+      "images": [
+        {
+          "path": "/assets/images/sketches/mongolia.jpg",
+          "title": "Khogno Khan mountains"
+        }
+      ]
+    },
+    {
+      "id": "mongolia-khogno-khan-ger-camp",
+      "location": "Khogno Khan Nature Reserve, Mongolia",
+      "category": "",
+      "country": "Mongolia",
+      "latitude": 47.154,
+      "longitude": 103.719,
+      "date": "2026-06-11",
+      "images": [
+        {
+          "path": "/assets/images/sketches/mongolia-2.jpg",
+          "title": "Ger camp at Khogno Khan"
+        }
+      ]
+    },
+    {
+      "id": "whw-auchreoch-bridge",
+      "location": "Auchreoch, West Highland Way, Scotland",
+      "category": "West Highland Way",
+      "country": "Scotland",
+      "latitude": 56.405,
+      "longitude": -4.647,
+      "date": "2026-05-11",
+      "images": [
+        {
+          "path": "/assets/images/sketches/auchreoch-west-highland-way.jpg",
+          "title": "Camping under Auchreoch bridge"
+        }
+      ]
+    },
+    {
+      "id": "whw-crianlarich-tyndrum",
+      "location": "West Highland Way near Crianlarich, Scotland",
+      "category": "West Highland Way",
+      "country": "Scotland",
+      "latitude": 56.3922,
+      "longitude": -4.6142,
+      "date": "2026-05-10",
+      "images": [
+        {
+          "path": "/assets/images/sketches/west-highland-way-2.jpg",
+          "title": "Highlands between Crianlarich and Tyndrum"
+        }
+      ]
+    },
+    {
+      "id": "whw-loch-lomond-wild-camp",
+      "location": "Loch Lomond, Scotland",
+      "category": "West Highland Way",
+      "country": "Scotland",
+      "latitude": 56.255,
+      "longitude": -4.69,
+      "date": "2026-05-08",
+      "images": [
+        {
+          "path": "/assets/images/sketches/loch-lomond-west-highland-way.jpg",
+          "title": "Wild camping at Loch Lomond"
+        }
+      ]
+    },
+    {
+      "id": "whw-tom-wheldon-memorial-bench",
+      "location": "Tom Wheldon Memorial Bench, Loch Lomond, Scotland",
+      "category": "West Highland Way",
+      "country": "Scotland",
+      "latitude": 56.218,
+      "longitude": -4.664,
+      "date": "2026-05-08",
+      "images": [
+        {
+          "path": "/assets/images/sketches/tom-whelan-memorial-bench-west-highland-way.jpg",
+          "title": "Tom Wheldon Memorial Bench"
+        }
+      ]
+    },
+    {
+      "id": "whw-cashel-campsite",
+      "location": "Cashel Campsite, Loch Lomond, Scotland",
+      "category": "West Highland Way",
+      "country": "Scotland",
+      "latitude": 56.147,
+      "longitude": -4.594,
+      "date": "2026-05-07",
+      "images": [
+        {
+          "path": "/assets/images/sketches/cashel-campsite-west-highland-way.jpg",
+          "title": "Cashel Campsite"
+        }
+      ]
+    },
+    {
+      "id": "whw-conic-hill",
+      "location": "Conic Hill, Scotland",
+      "category": "West Highland Way",
+      "country": "Scotland",
+      "latitude": 56.0969,
+      "longitude": -4.5238,
+      "date": "2026-05-06",
+      "images": [
+        {
+          "path": "/assets/images/sketches/conic-hill-west-highland-way.jpg",
+          "title": "Camping below Conic Hill"
+        }
+      ]
+    },
+    {
+      "id": "borneo-sekonyer-river",
+      "location": "Sekonyer River, Tanjung Puting National Park, Indonesia",
+      "category": "",
+      "country": "Indonesia",
+      "latitude": -2.803,
+      "longitude": 111.744,
+      "date": "2026-01-15",
+      "images": [
+        {
+          "path": "/assets/images/sketches/sekoyer-river.jpg",
+          "title": "On the Sekonyer River"
+        }
+      ]
+    },
+    {
       "id": "tmb-chamonix-utmb",
       "location": "Chamonix-Mont-Blanc, France",
       "category": "Tour du Mont Blanc",
